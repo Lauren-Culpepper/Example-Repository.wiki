@@ -8,6 +8,8 @@ Here is some example text.
 
 ## Heading 2
 
+[lizzybeth515@icloud.com](mailto:lizzybeth515@icloud.com)
+
 ### Heading 3
 
 Welcome to the Example-Repository wiki!
